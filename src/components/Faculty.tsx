@@ -5,7 +5,6 @@ import dhyogoImg from '../assets/faculty/dhyogo.webp';
 import marcioImg from '../assets/faculty/marcio.webp';
 import gustavoImg from '../assets/faculty/gustavo.webp';
 import brunoDamasioImg from '../assets/faculty/bruno_damasio.webp';
-import brunoBezerraImg from '../assets/faculty/bruno_bezerra.webp';
 import matheusImg from '../assets/faculty/matheus.webp';
 
 const facultyMembers = [
@@ -38,12 +37,6 @@ const facultyMembers = [
     title: "Oceanógrafo e Mestre pela USP",
     image: brunoDamasioImg,
     resume: "Gerente Geral na Aquifero Serviços de Remediação. Lidera projetos no exterior com tecnologias como biorremediação, oxidação in situ e sistemas Pump & Treat."
-  },
-  {
-    name: "Bruno Bezerra",
-    title: "Engenheiro Ambiental e Especialista",
-    image: brunoBezerraImg,
-    resume: "Diretor da Bezerra Ambiental com mais de 10 anos de experiência em licenciamento. Seu foco é unir conhecimento técnico e prática para soluções ambientais inovadoras."
   },
   {
     name: "Matheus Bertolino",
