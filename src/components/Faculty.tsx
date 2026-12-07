@@ -124,7 +124,7 @@ export default function Faculty() {
 
         {/* Section Header */}
         <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-5xl font-bold mb-4 font-primary uppercase tracking-wide leading-tight">
+          <h2 className="text-2xl md:text-4xl font-bold mb-4 font-primary uppercase tracking-wide leading-tight">
             Conheça alguns de{" "}
             <span className="inline-block bg-brand-gradient text-[var(--color-brand-dark)] px-4 py-1.5 mt-2 mb-1 shape-leaf transform -skew-x-6 font-extrabold shadow-md">
               <span className="inline-block transform skew-x-6 tracking-wider">Nossos Professores</span>

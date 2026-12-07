@@ -33,7 +33,7 @@ export default function FAQ() {
       <div className="max-w-4xl mx-auto px-6 relative z-10">
         
         <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-5xl font-bold mb-4 font-primary uppercase tracking-wide">
+          <h2 className="text-2xl font-bold mb-4 font-primary uppercase tracking-wide">
             Perguntas <span className="text-brand-gradient">Frequentes</span>
           </h2>
           <p className="text-[var(--color-brand-dark)]/70 max-w-2xl mx-auto font-secondary">Tire suas dúvidas finais sobre a certificação e as aulas da Pós GRAC.</p>

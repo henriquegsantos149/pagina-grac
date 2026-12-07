@@ -18,7 +18,7 @@ export default function ProblemObjective() {
               <AlertTriangle className="w-5 h-5" />
               <span>O Desafio da Remediação de Precisão</span>
             </div>
-            <h2 className="text-3xl md:text-5xl font-bold mb-8 font-primary uppercase leading-tight">
+            <h2 className="text-xl sm:text-2xl md:text-4xl font-bold mb-8 font-primary uppercase leading-tight">
               Do Passivo Ambiental <br className="hidden lg:block"/> à <span className="text-brand-gradient">Área Recuperada</span>
             </h2>
             <div className="space-y-6 text-lg text-[var(--color-brand-dark)]/70 font-secondary">

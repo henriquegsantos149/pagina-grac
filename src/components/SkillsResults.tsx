@@ -40,7 +40,7 @@ export default function SkillsResults() {
       <div className="max-w-7xl mx-auto px-6">
         
         <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-5xl font-bold mb-4 font-primary uppercase tracking-wide">
+          <h2 className="text-2xl md:text-4xl font-bold mb-4 font-primary uppercase tracking-wide">
             Habilidades e <span className="text-brand-gradient">Resultados Esperados</span>
           </h2>
           <p className="text-[var(--color-brand-dark)]/70 max-w-2xl mx-auto">Desenvolva as competências mais valorizadas pelo mercado de remediação de áreas contaminadas.</p>

@@ -18,7 +18,7 @@ export default function TargetAudience() {
       <div className="max-w-7xl mx-auto px-6 relative z-10 flex flex-col lg:flex-row gap-16 items-center">
         
         <div className="lg:w-1/2">
-          <h2 className="text-3xl md:text-5xl font-bold mb-6 font-primary uppercase tracking-wide">
+          <h2 className="text-2xl md:text-4xl font-bold mb-6 font-primary uppercase tracking-wide">
             Para <span className="text-brand-gradient">Quem é</span> o Curso?
           </h2>
           <p className="text-[var(--color-brand-dark)]/70 text-lg font-secondary mb-10 leading-relaxed">

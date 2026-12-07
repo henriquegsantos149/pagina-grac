@@ -26,7 +26,7 @@ export default function CallToAction({ onOpenModal }: CallToActionProps) {
           {/* subtle glowing lines */}
           <div className="absolute top-0 left-0 w-full h-[1px] bg-brand-gradient opacity-50"></div>
           
-          <h2 className="text-4xl md:text-6xl font-bold mb-6 text-[var(--color-brand-light)] relative z-10 font-primary uppercase tracking-wide leading-tight">
+          <h2 className="text-2xl md:text-5xl font-bold mb-6 text-[var(--color-brand-light)] relative z-10 font-primary uppercase tracking-wide leading-tight">
             Pronto para dar o <br/>
             <span className="inline-block bg-brand-gradient text-[var(--color-brand-dark)] px-4 py-2 mt-3 shape-leaf transform -skew-x-6"><span className="inline-block transform skew-x-6">Próximo Passo?</span></span>
           </h2>
@@ -39,7 +39,7 @@ export default function CallToAction({ onOpenModal }: CallToActionProps) {
             <button 
               onClick={() => onOpenModal(checkoutUrl)}
               aria-label="Inscreva-se agora na Pós-Graduação em Gerenciamento e Remediação de Áreas Contaminadas"
-              className="shape-leaf cursor-pointer group relative inline-flex items-center justify-center gap-3 px-10 py-5 bg-brand-gradient text-[var(--color-brand-dark)] font-bold text-lg overflow-hidden transition-all hover:scale-105 active:scale-95 w-full sm:w-auto shadow-[0_0_30px_rgba(149,166,23,0.4)] hover:shadow-[0_0_40px_rgba(149,166,23,0.6)]"
+              className="shape-leaf cursor-pointer group relative inline-flex items-center justify-center gap-3 px-10 py-5 bg-brand-gradient text-[var(--color-brand-dark)] font-bold text-base overflow-hidden transition-all hover:scale-105 active:scale-95 w-full sm:w-auto shadow-[0_0_30px_rgba(149,166,23,0.4)] hover:shadow-[0_0_40px_rgba(149,166,23,0.6)]"
             >
               <span className="relative z-10 flex items-center gap-2 uppercase tracking-wide font-primary">
                 Inscreva-se Agora

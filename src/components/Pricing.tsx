@@ -25,7 +25,7 @@ export default function Pricing({ onOpenModal, isWaitingList = false }: PricingP
 
       <div className="max-w-6xl mx-auto px-6 relative z-10">
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold mb-4 font-primary uppercase tracking-wide text-[var(--color-brand-dark)]">
+          <h2 className="text-3xl md:text-4xl font-bold mb-4 font-primary uppercase tracking-wide text-[var(--color-brand-dark)]">
             Investimento <span className="text-brand-gradient">Exclusivo</span>
           </h2>
           <p className="text-[var(--color-brand-dark)]/70 max-w-2xl mx-auto font-secondary">
@@ -78,7 +78,7 @@ export default function Pricing({ onOpenModal, isWaitingList = false }: PricingP
                 </h4>
                 
                 <div className="mb-6">
-                  <span className="text-lg md:text-xl font-bold font-primary text-[var(--color-brand-dark)]/80 block mb-1">
+                  <span className="text-base md:text-lg font-bold font-primary text-[var(--color-brand-dark)]/80 block mb-1">
                     12x de
                   </span>
                   <span className="text-5xl md:text-6xl font-black font-impact tracking-wider text-brand-gradient">
